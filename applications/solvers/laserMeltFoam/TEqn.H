@@ -83,7 +83,7 @@
     else if (i == (nTCorrectors - 1))
     {
       Warning 
-          << "Temperature equation did not converge, reducing the time step: " << endl
+          << "Temperature equation did not converge, reducing the time step: " << endl;
         T = T.oldTime();  
         U = U.oldTime();
         phi = phi.oldTime();
